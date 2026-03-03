@@ -1,0 +1,10 @@
+BASE_URL = http://209.38.125.127:7009/
+PORT = 7009
+DBNAME = senditoo
+DBUSER = root
+DBPWD = 'admin#123'
+DBHOST = localhost
+EMAIL_USERNAME = sumitchatterjee1005@gmail.com
+EMAIL_PASSWORD = eiaj ncmf jieo zoty
+JWT_SECRET_KEY = Test@123
+JWT_EXPIRE = 30M

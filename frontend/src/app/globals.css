@@ -1,0 +1,11 @@
+@import "tailwindcss";
+   ::-webkit-scrollbar{width:8px;height:8px}
+    ::-webkit-scrollbar-thumb{background:#E3E2EE;border-radius:8px}
+    ::-webkit-scrollbar-track{background:transparent}
+       body{ font-family: "Kumbh Sans", sans-serif; overflow: visible !important; }
+      @media screen and (max-width: 1024px) {
+      .left_pannel { transition-timing-function: cubic-bezier(0.77, 0.2, 0.05, 1.0); -webkit-transition: -webkit-transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); transition: -webkit-transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); -o-transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); }
+      .menu_active .left_pannel { transform: translateX(100%); }
+      .menu_active main { margin-left: 0; }
+      }
+

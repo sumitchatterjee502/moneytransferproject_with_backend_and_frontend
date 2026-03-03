@@ -1,0 +1,47 @@
+    
+    body{ font-family: "Kumbh Sans", sans-serif; }
+    .swiper-button-prev:after, .swiper-button-next:after { content: none; }
+    .active img.default-icon { display: none; }
+    .active img.active-icon { display: block; }
+    .outer_body { height: calc(100vh - 104px); }
+    .inner_dody { height: calc(100vh - 140px); }
+    .swiper-pagination-bullet { width: 12px; height: 12px; background: #fff; opacity: 1; border: 2px solid #fff; }
+    .swiper-pagination-bullet-active { background: #EE34B1; }
+
+    .iti__selected-dial-code,.iti__country-list .dial-code { display: none !important; }
+    .iti__flag-container { right: 0; width: 100%; }
+    .iti--allow-dropdown input, .iti--allow-dropdown input[type=text], .iti--allow-dropdown input[type=tel], .iti--separate-dial-code input, .iti--separate-dial-code input[type=text], .iti--separate-dial-code input[type=tel] { opacity: 0; }
+    .iti.iti--allow-dropdown { height: 100%; }
+    .iti__selected-flag { padding: 10px; }
+
+
+    @media screen and (max-width: 1280px) {
+      .outer_body { height: calc(100vh - 84px); }
+    }
+
+    @media screen and (max-width: 1024px) {
+      .left_pannel { transition-timing-function: cubic-bezier(0.77, 0.2, 0.05, 1.0); -webkit-transition: -webkit-transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); transition: -webkit-transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); -o-transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0); }
+      .menu_active .left_pannel { transform: translateX(100%); }
+      .menu_active main { margin-left: 0; }
+      .swiper-pagination-bullet { width: 10px; height: 10px; }
+      .outer_body { height: auto; }
+      .inner_dody { height: auto; }
+
+      /* -----06/08/25--- */
+
+      .outer_body{
+        height: calc(100% - 57px);
+        justify-content: space-between;
+      }
+
+    }   
+    .rece-paid{
+      cursor: pointer;
+    }
+
+    .rece-paid.active{
+      border: 1px solid #EE34B1;
+      border-radius: 8px;
+      cursor: pointer;
+      padding: 10px;
+    }
